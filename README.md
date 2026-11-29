@@ -1,6 +1,6 @@
 # AI Project Steward
 
-![AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Codex and Claude Code.](assets/social-preview.png)
+<img src="assets/social-preview.png" width="520" alt="AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Codex and Claude Code.">
 
 **Bring your ideas to life with AI, while your judgment shapes what gets built.**
 
