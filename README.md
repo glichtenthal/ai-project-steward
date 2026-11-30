@@ -1,6 +1,6 @@
 # AI Project Steward
 
-<img src="assets/social-preview.png" width="520" alt="AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Codex and Claude Code.">
+<img src="assets/social-preview.png" width="520" alt="AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Claude + Codex.">
 
 **Bring your ideas to life with AI, while your judgment shapes what gets built.**
 
@@ -89,7 +89,7 @@ Review this deployment plan and identify what needs an explicit approval, backup
 
 **Stable Codex release:** [v2.1.3](https://github.com/glichtenthal/ai-project-steward/releases/tag/v2.1.3), approved with the explicit exceptions in the [bounded clearance review](docs/release-review-v2.1.3-2026-11-02.md#november-3-clearance-addendum). The tested instruction payload is unchanged from 2.1.3-rc.1. Previously accepted decisions stay accepted until the user approves a replacement.
 
-**Stable Claude Code release:** [v2.1.3-claude](https://github.com/glichtenthal/ai-project-steward/releases/tag/v2.1.3-claude), published 2026-11-08, with SKILL.md bytes identical to Codex v2.1.3. Its Claude Code CLI evaluation recorded 10/10 behavioral cases passing and 3/4 composition cases passing, with the cross-platform case not run. The owner accepted documented bounded exceptions. [Claude release metadata](metadata/release-claude.json) and [retained Claude evaluation](evals/results/v2.1.3-rc.1-claude.md) describe the test scope. This is **Claude Code authorization only**, not validation of native Claude on claude.ai.
+**Stable Claude Code release:** [v2.1.3-claude](https://github.com/glichtenthal/ai-project-steward/releases/tag/v2.1.3-claude), published 2026-11-08, with SKILL.md bytes identical to Codex v2.1.3. Its Claude Code CLI evaluation recorded 10/10 behavioral cases passing and 3/4 composition cases passing, with the cross-platform case not run. The owner accepted documented bounded exceptions. [Claude release metadata](metadata/release-claude.json) and [retained Claude evaluation](evals/results/v2.1.3-rc.1-claude.md) describe the test scope. That release evaluation covered Claude Code. The separate Chat and Cowork checks below exercised the published r2 ZIP.
 
 The Codex strict regression gate did **not** pass. The shared routine-label natural-activation miss, mixed runtime/incomplete per-window coverage, inconclusive baseline build and unexecuted cross-platform case remain disclosed. Use explicit invocation when Steward coverage matters. Neither release establishes general speed/cost gains, reliable automatic activation, three-platform certification or autonomous recursive improvement. [Codex metadata](metadata/release.json) and [candidate evidence](evals/results/v2.1.3-rc.1-codex.md) retain its scope and limitations.
 
@@ -123,7 +123,7 @@ The [Claude Code evaluation](evals/results/v2.1.3-rc.1-claude.md) recorded 10/10
 
 Native plugin packages for ChatGPT/Codex and Claude/Cowork/Claude Code are available as [v2.1.3-plugin.1 prerelease candidates](https://github.com/glichtenthal/ai-project-steward/releases/tag/v2.1.3-plugin.1). Both contain the same reviewed v2.1.3 skill instructions. See [native plugin candidates](docs/native-plugin-candidates.md) for the build and pilot validation process.
 
-**Native Claude (claude.ai) has not been validated on v2.1.3.** The Claude Code ZIP is not a certified claude.ai upgrade. Keep existing native-Claude or ChatGPT installations unchanged until the intended surface is tested and approved. The earlier [v2.1.2 release](https://github.com/glichtenthal/ai-project-steward/releases/tag/v2.1.2) remains available for historical scope and rollback.
+**Claude Chat and Cowork.** Install the r2 ZIP through the personal plugin uploader and invoke AI Project Steward by name. In two fresh sessions without attachments, a web chat and a desktop Cowork file task each matched the released SHA-256 hashes for `SKILL.md` and `metadata/release.json`. Both kept automatic sharing of private meeting summaries subject to human approval. Cowork also delivered a plan file. These checks covered explicit invocation on one personal account. The CLI evaluation and its exceptions are documented above.
 
 ## How it fits with the judgment loop
 
