@@ -95,6 +95,8 @@ The Codex strict regression gate did **not** pass. The shared routine-label natu
 
 ## Install
 
+Using ChatGPT Work? [Download the skill and follow the install steps](https://glichtenthal.github.io/agent-skills/ai-project-steward/#install-heading).
+
 ### Codex 2.1.3
 
 Download `ai-project-steward-2.1.3-codex.zip` and `STEWARD-SHA256SUMS` from the [v2.1.3 release](https://github.com/glichtenthal/ai-project-steward/releases/tag/v2.1.3). Verify the archive's SHA-256 before extracting. Use the release asset rather than a full source checkout or the historical 110-file pilot ZIP.
